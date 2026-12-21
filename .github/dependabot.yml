@@ -5,9 +5,15 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
 
   # Keeps the actions in .github/workflows current.
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      actions:
+        update-types: ["major", "minor", "patch"]
